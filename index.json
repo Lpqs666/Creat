@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "name": "SiteForge",
+  "theme": {
+    "accent": "#6845d7",
+    "bg": "#ffffff",
+    "ink": "#26223a",
+    "radius": 22
+  },
+  "blocks": [
+    {
+      "id": "my38niz06hfzch",
+      "type": "hero",
+      "title": "Соберите сайт своей мечты",
+      "text": "Создавайте страницы из готовых блоков. Меняйте тексты, фотографии и цвета в пару нажатий.",
+      "icon": "spark",
+      "position": "top",
+      "image": "",
+      "visible": true,
+      "kicker": "SiteForge · конструктор",
+      "button": "Посмотреть возможности"
+    },
+    {
+      "id": "my38niz0tjw43l",
+      "type": "features",
+      "title": "Всё для вашего сайта",
+      "text": "Выберите блок и настройте его под свою задачу.",
+      "icon": "spark",
+      "position": "top",
+      "image": "",
+      "visible": true,
+      "items": [
+        {
+          "title": "Визуальный редактор",
+          "text": "Настраивайте страницу прямо на холсте.",
+          "icon": "layers"
+        },
+        {
+          "title": "Готовые блоки",
+          "text": "Собирайте страницу из разделов.",
+          "icon": "grid"
+        },
+        {
+          "title": "Экспорт HTML",
+          "text": "Скачивайте готовую страницу.",
+          "icon": "download"
+        }
+      ]
+    },
+    {
+      "id": "my38niz05rrfsh",
+      "type": "steps",
+      "title": "Как это работает",
+      "text": "Три простых шага.",
+      "icon": "spark",
+      "position": "top",
+      "image": "",
+      "visible": true,
+      "items": [
+        {
+          "title": "Выберите блок",
+          "text": "Добавьте нужный раздел.",
+          "icon": "grid"
+        },
+        {
+          "title": "Настройте",
+          "text": "Измените текст и оформление.",
+          "icon": "palette"
+        },
+        {
+          "title": "Скачайте",
+          "text": "Сохраните готовый HTML.",
+          "icon": "download"
+        }
+      ]
+    },
+    {
+      "id": "my38niz0igqgcx",
+      "type": "pricing",
+      "title": "Тарифы",
+      "text": "Пример тарифных планов.",
+      "icon": "spark",
+      "position": "top",
+      "image": "",
+      "visible": true,
+      "items": [
+        {
+          "title": "Free",
+          "text": "Для первых экспериментов",
+          "price": "0 ₽",
+          "icon": "spark"
+        },
+        {
+          "title": "Pro",
+          "text": "Для личных проектов",
+          "price": "990 ₽",
+          "icon": "bolt"
+        },
+        {
+          "title": "Business",
+          "text": "Для команд",
+          "price": "2490 ₽",
+          "icon": "layers"
+        }
+      ]
+    },
+    {
+      "id": "my38niz0ujq2gl",
+      "type": "faq",
+      "title": "Частые вопросы",
+      "text": "",
+      "icon": "spark",
+      "position": "top",
+      "image": "",
+      "visible": true,
+      "items": [
+        {
+          "title": "Нужно ли программировать?",
+          "text": "Нет, блоки можно настроить в редакторе."
+        },
+        {
+          "title": "Как сохранить страницу?",
+          "text": "Нажмите «Экспорт HTML» и сохраните файл."
+        }
+      ]
+    },
+    {
+      "id": "my38niz0shejfl",
+      "type": "cta",
+      "title": "Начните свой проект",
+      "text": "Выберите блоки и оформите страницу по своему вкусу.",
+      "icon": "spark",
+      "position": "top",
+      "image": "",
+      "visible": true,
+      "button": "К началу"
+    }
+  ]
+}
